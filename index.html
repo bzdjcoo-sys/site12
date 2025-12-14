@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Btbite | Gaming Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+header{
+    padding:25px;
+    text-align:center;
+    border-bottom:3px solid #1E90FF; /* أزرق بدل الأحمر */
+    position: sticky;
+    top: 0;
+    background:black;
+    z-index: 100;
+}
+.logo{
+    font-family:'Orbitron', sans-serif;
+    font-size:55px;
+    color:#1E90FF;
+    animation: glow 1.5s infinite alternate;
+}
+@keyframes glow{
+    from{ text-shadow:0 0 10px #1E90FF; }
+    to{ text-shadow:0 0 30px #00BFFF; }
+}
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-size:18px;
+}
+nav a:hover{color:#1E90FF;}
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+.hero h1{
+    color:#1E90FF;
+    font-size:40px;
+}
+section{
+    padding:50px 20px;
+    max-width:800px;
+    margin:auto;
+}
+.game-box{
+    background:#0e0e0e;
+    border:2px solid #1E90FF;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:50px;
+}
+.game-title{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:25px;
+}
+.game-title h2{
+    color:#1E90FF;
+    font-size:28px;
+}
+.item{
+    background:black;
+    border:1px solid #1E90FF;
+    border-radius:15px;
+    padding:40px 20px;
+    text-align:center;
+    margin-bottom:30px;
+    transition:0.3s;
+}
+.item:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px #1E90FF;
+}
+.item h3{
+    color:#1E90FF;
+    font-size:24px;
+    margin-bottom:20px;
+}
+.btn{
+    margin-top:10px;
+    padding:15px;
+    width:60%;
+    background:#1E90FF;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+.btn:hover{background:#00BFFF;}
+footer{
+    border-top:3px solid #1E90FF;
+    text-align:center;
+    padding:25px;
+}
+footer a{
+    color:#1E90FF;
+    margin:10px;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+<header>
+    <div class="logo">🔥 Btbite 🔥</div>
+    <nav>
+        <a href="#robux100">100 Robux</a>
+        <a href="#robux400">400 Robux</a>
+        <a href="#robux800">800 Robux</a>
+        <a href="#robux1700">1700 Robux</a>
+        <a href="#freefire100">100 Diamonds</a>
+        <a href="#freefire500">500 Diamonds</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>THE BEST IN THE WORLD 🌍🔥</h1>
+</div>
+
+<!-- ROBUX 100 -->
+<section id="robux100">
+<div class="game-box">
+<div class="game-title"><h2>ROBLOX – 100 ROBUX</h2></div>
+<div class="item">
+<h3>100 Robux</h3>
+<button class="btn" onclick="order('100 Robux')">Order</button>
+</div>
+</div>
+</section>
+
+<!-- ROBUX 400 -->
+<section id="robux400">
+<div class="game-box">
+<div class="game-title"><h2>ROBLOX – 400 ROBUX</h2></div>
+<div class="item">
+<h3>400 Robux</h3>
+<button class="btn" onclick="order('400 Robux')">Order</button>
+</div>
+</div>
+</section>
+
+<!-- ROBUX 800 -->
+<section id="robux800">
+<div class="game-box">
+<div class="game-title"><h2>ROBLOX – 800 ROBUX</h2></div>
+<div class="item">
+<h3>800 Robux</h3>
+<button class="btn" onclick="order('800 Robux')">Order</button>
+</div>
+</div>
+</section>
+
+<!-- ROBUX 1700 -->
+<section id="robux1700">
+<div class="game-box">
+<div class="game-title"><h2>ROBLOX – 1700 ROBUX</h2></div>
+<div class="item">
+<h3>1700 Robux</h3>
+<button class="btn" onclick="order('1700 Robux')">Order</button>
+</div>
+</div>
+</section>
+
+<!-- FREE FIRE 100 -->
+<section id="freefire100">
+<div class="game-box">
+<div class="game-title"><h2>FREE FIRE – 100 DIAMONDS</h2></div>
+<div class="item">
+<h3>100 Diamonds</h3>
+<button class="btn" onclick="order('100 Free Fire Diamonds')">Order</button>
+</div>
+</div>
+</section>
+
+<!-- FREE FIRE 500 -->
+<section id="freefire500">
+<div class="game-box">
+<div class="game-title"><h2>FREE FIRE – 500 DIAMONDS</h2></div>
+<div class="item">
+<h3>500 Diamonds</h3>
+<button class="btn" onclick="order('500 Free Fire Diamonds')">Order</button>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 - Btbite</p>
+<a href="https://www.instagram.com/__n4g2?igsh=MXJnbjVnYnlpdG81Nw==">Instagram</a>
+<a href="https://wa.me/212612950568">WhatsApp</a>
+<a href="https://discord.com/users/27w8">Discord</a>
+</footer>
+
+<script>
+function order(type){
+  window.open("https://wa.me/212612950568?text=طلب " + type,"_blank");
+}
+</script>
+
+</body>
+</html>
